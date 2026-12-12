@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap');
+
+:root {
+  --fundo: #0b1220;
+  --painel: #131e30;
+  --painel-2: #19263a;
+  --texto: #f4f7fb;
+  --suave: #9eacc0;
+  --verde: #a3f36b;
+  --borda: rgba(255,255,255,.09);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font-family: 'DM Sans', sans-serif; }
+.topo { height: 74px; padding: 0 max(6%, calc((100% - 1120px)/2)); display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid var(--borda); }
+.marca { display:flex; align-items:center; gap:10px; font-family:Outfit,sans-serif; font-weight:800; letter-spacing:1px; }
+.marca-icone { font-size:25px; }
+.destaque { color:var(--verde); }
+.etiqueta,.sobretitulo,.dia-nome,.rotulo { font-size:11px; font-weight:800; letter-spacing:1.6px; color:var(--suave); }
+.etiqueta { border:1px solid var(--borda); padding:8px 12px; border-radius:30px; }
+.container { max-width:1120px; margin:auto; padding:48px 24px 28px; }
+.boas-vindas { display:flex; align-items:center; justify-content:space-between; min-height:210px; padding:12px 2px 30px; }
+.sobretitulo { color:var(--verde); margin:0 0 12px; }
+h1,h2,h3,p { margin-top:0; }
+h1 { font:800 clamp(38px,6vw,62px)/1.02 Outfit,sans-serif; letter-spacing:-1.8px; margin-bottom:16px; }
+.intro { color:var(--suave); line-height:1.7; max-width:590px; margin:0; }
+.bola { width:150px; height:150px; border-radius:50%; background:linear-gradient(145deg,#263b52,#142238); display:grid; place-items:center; font-size:75px; box-shadow:0 20px 60px #0005; }
+.painel-progresso { background:var(--painel); border:1px solid var(--borda); border-radius:16px; padding:20px 22px; margin:16px 0 42px; }
+.progresso-texto { display:flex; align-items:center; justify-content:space-between; }
+.progresso-texto strong { display:block; font:700 28px Outfit,sans-serif; margin-top:5px; }
+#progresso-descricao { color:var(--suave); font-size:13px; margin:0; }
+.barra { height:9px; background:#263449; border-radius:20px; overflow:hidden; margin-top:16px; }
+#barra-progresso { width:0; height:100%; background:var(--verde); border-radius:20px; transition:width .25s ease; }
+.cabecalho-secao { display:flex; justify-content:space-between; align-items:end; margin-bottom:18px; }
+h2 { font:700 29px Outfit,sans-serif; margin:0; }
+.botao-secundario { background:transparent; border:1px solid var(--borda); color:var(--suave); padding:10px 13px; border-radius:9px; font:600 12px 'DM Sans'; cursor:pointer; }
+.botao-secundario:hover { color:var(--texto); border-color:var(--verde); }
+.semana { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; }
+.dia { background:var(--painel); border:1px solid var(--borda); border-radius:15px; padding:19px; transition:border-color .2s,opacity .2s; }
+.dia.feito { border-color:rgba(163,243,107,.65); }
+.dia-topo { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.dia-nome { color:var(--verde); font-size:10px; }
+h3 { font:600 19px Outfit,sans-serif; margin:5px 0 0; }
+.dia-icone { width:43px; height:43px; display:grid; place-items:center; border-radius:12px; background:var(--painel-2); font-size:21px; }
+.descricao-dia { color:var(--suave); font-size:13px; line-height:1.5; margin:13px 0; min-height:39px; }
+.exercicios { list-style:none; margin:0; padding:0; border-top:1px solid var(--borda); }
+.exercicios li { display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px solid var(--borda); font-size:13px; }
+.exercicios li span { color:var(--suave); white-space:nowrap; font-size:12px; }
+.dia-rodape { display:flex; align-items:center; justify-content:space-between; padding-top:15px; color:var(--suave); font-size:12px; }
+.dia-rodape label { display:flex; align-items:center; gap:7px; cursor:pointer; color:var(--texto); font-weight:600; }
+input[type=checkbox] { accent-color:var(--verde); width:16px; height:16px; cursor:pointer; }
+.dia.feito .dia-topo h3 { color:var(--verde); }
+.lembrete { display:flex; gap:15px; background:#1a2b27; border:1px solid #38533c; padding:19px; border-radius:15px; margin-top:24px; }
+.lembrete-icone { font-size:23px; }
+.lembrete h3 { margin:0 0 6px; font-size:17px; }
+.lembrete p { color:#c0d0c4; font-size:13px; line-height:1.65; margin:0; }
+footer { text-align:center; color:#63738a; font-size:10px; letter-spacing:1.5px; padding:35px 0 8px; }
+@media(max-width:700px) {
+  .container { padding:30px 16px 22px; }
+  .topo { padding:0 17px; height:65px; }
+  .boas-vindas { min-height:unset; padding:18px 0 28px; }
+  .bola { width:78px; height:78px; font-size:39px; flex-shrink:0; margin-left:10px; }
+  .intro { font-size:13px; }
+  .painel-progresso { margin:8px 0 32px; padding:17px; }
+  .semana { grid-template-columns:1fr; }
+  .cabecalho-secao { align-items:center; gap:10px; }
+  h2 { font-size:24px; }
+  .botao-secundario { padding:9px; font-size:11px; }
+}

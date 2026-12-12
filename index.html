@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>Meu Treino | Organizador Semanal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca"><span class="marca-icone">⚽</span><span>MEU<span class="destaque">TREINO</span></span></div>
+    <span class="etiqueta">PLANO SEMANAL</span>
+  </header>
+
+  <main class="container">
+    <section class="boas-vindas">
+      <div>
+        <p class="sobretitulo">ORGANIZE SUA ROTINA</p>
+        <h1>Seu treino.<br><span class="destaque">Sua evolução.</span></h1>
+        <p class="intro">Um espaço simples para acompanhar seus exercícios, cuidar da recuperação e manter sua rotina em equilíbrio com o futebol.</p>
+      </div>
+      <div class="bola" aria-hidden="true">⚽</div>
+    </section>
+
+    <section class="painel-progresso">
+      <div class="progresso-texto">
+        <div><span class="rotulo">PROGRESSO DA SEMANA</span><strong id="progresso-numero">0%</strong></div>
+        <p id="progresso-descricao">0 de 7 dias concluídos</p>
+      </div>
+      <div class="barra"><div id="barra-progresso"></div></div>
+    </section>
+
+    <section class="cabecalho-secao">
+      <div><p class="sobretitulo">SUA PROGRAMAÇÃO</p><h2>Treinos da semana</h2></div>
+      <button class="botao-secundario" id="resetar">↻ Reiniciar semana</button>
+    </section>
+
+    <section class="semana" id="semana">
+      <article class="dia" data-dia="segunda">
+        <div class="dia-topo"><div><span class="dia-nome">SEGUNDA-FEIRA</span><h3>Superior + abdômen</h3></div><span class="dia-icone">💪</span></div>
+        <p class="descricao-dia">Peito, braços, costas e fortalecimento do abdômen.</p>
+        <ul class="exercicios">
+          <li>Flexão tradicional <span>3 × 8–15</span></li>
+          <li>Flexão diamante adaptada <span>2 × 8–10</span></li>
+          <li>Superman <span>2 × 12</span></li>
+          <li>Abdominal reverso <span>2 × 12</span></li>
+          <li>Prancha <span>2 × 30 s</span></li>
+        </ul>
+        <div class="dia-rodape"><span>⏱ 30–40 min</span><label><input type="checkbox" class="concluido"> Concluído</label></div>
+      </article>
+
+      <article class="dia descanso" data-dia="terca">
+        <div class="dia-topo"><div><span class="dia-nome">TERÇA-FEIRA</span><h3>Futebol + recuperação</h3></div><span class="dia-icone">⚽</span></div>
+        <p class="descricao-dia">Seu futebol de aproximadamente 1 hora e recuperação leve.</p>
+        <ul class="exercicios">
+          <li>Futebol <span>~60 min</span></li>
+          <li>Mobilidade leve <span>5–10 min</span></li>
+          <li>Sem treino adicional de força <span>✓</span></li>
+        </ul>
+        <div class="dia-rodape"><span>🌿 Recuperação</span><label><input type="checkbox" class="concluido"> Concluído</label></div>
+      </article>
+
+      <article class="dia" data-dia="quarta">
+        <div class="dia-topo"><div><span class="dia-nome">QUARTA-FEIRA</span><h3>Pernas + estabilidade</h3></div><span class="dia-icone">🦵</span></div>
+        <p class="descricao-dia">Força das pernas, glúteos, panturrilhas e equilíbrio.</p>
+        <ul class="exercicios">
+          <li>Agachamento livre <span>2 × 12</span></li>
+          <li>Afundo alternado <span>2 × 8 por perna</span></li>
+          <li>Ponte de glúteos <span>2 × 12</span></li>
+          <li>Panturrilha em pé <span>2 × 15</span></li>
+          <li>Equilíbrio em uma perna <span>2 × 30 s/lado</span></li>
+        </ul>
+        <div class="dia-rodape"><span>⏱ 30–40 min</span><label><input type="checkbox" class="concluido"> Concluído</label></div>
+      </article>
+
+      <article class="dia descanso" data-dia="quinta">
+        <div class="dia-topo"><div><span class="dia-nome">QUINTA-FEIRA</span><h3>Futebol + mobilidade</h3></div><span class="dia-icone">⚽</span></div>
+        <p class="descricao-dia">Futebol e movimentos leves para quadril, tornozelos e pernas.</p>
+        <ul class="exercicios">
+          <li>Futebol <span>~60 min</span></li>
+          <li>Mobilidade leve <span>5–10 min</span></li>
+          <li>Sem treino adicional de força <span>✓</span></li>
+        </ul>
+        <div class="dia-rodape"><span>🌿 Recuperação</span><label><input type="checkbox" class="concluido"> Concluído</label></div>
+      </article>
+
+      <article class="dia" data-dia="sexta">
+        <div class="dia-topo"><div><span class="dia-nome">SEXTA-FEIRA</span><h3>Superior + abdômen</h3></div><span class="dia-icone">🔥</span></div>
+        <p class="descricao-dia">Fortalecimento da parte superior e estabilidade do tronco.</p>
+        <ul class="exercicios">
+          <li>Flexão tradicional <span>3 × 10–15</span></li>
+          <li>Flexão com joelhos apoiados <span>2 × 10</span></li>
+          <li>Superman <span>2 × 12</span></li>
+          <li>Prancha lateral <span>2 × 20 s/lado</span></li>
+          <li>Dead bug <span>2 × 10/lado</span></li>
+        </ul>
+        <div class="dia-rodape"><span>⏱ 30–40 min</span><label><input type="checkbox" class="concluido"> Concluído</label></div>
+      </article>
+
+      <article class="dia descanso" data-dia="sabado">
+        <div class="dia-topo"><div><span class="dia-nome">SÁBADO</span><h3>Futebol + recuperação</h3></div><span class="dia-icone">⚽</span></div>
+        <p class="descricao-dia">Jogue se estiver recuperado. Evite acrescentar treino intenso de pernas.</p>
+        <ul class="exercicios">
+          <li>Futebol, se estiver bem <span>~60 min</span></li>
+          <li>Alongamentos confortáveis <span>Leve</span></li>
+        </ul>
+        <div class="dia-rodape"><span>🌿 Recuperação</span><label><input type="checkbox" class="concluido"> Concluído</label></div>
+      </article>
+
+      <article class="dia descanso" data-dia="domingo">
+        <div class="dia-topo"><div><span class="dia-nome">DOMINGO</span><h3>Descanso</h3></div><span class="dia-icone">☀️</span></div>
+        <p class="descricao-dia">Dia para descansar e permitir que seu corpo se recupere.</p>
+        <ul class="exercicios"><li>Descanso de treino de força <span>✓</span></li></ul>
+        <div class="dia-rodape"><span>💤 Recuperação</span><label><input type="checkbox" class="concluido"> Concluído</label></div>
+      </article>
+    </section>
+
+    <section class="lembrete">
+      <span class="lembrete-icone">💡</span>
+      <div><h3>Cuide da recuperação</h3><p>Faça 5 minutos de aquecimento antes da força. Não treine até a exaustão. Se estiver muito cansado, com dor ou perceber queda no rendimento no futebol, reduza ou pule o treino e descanse. Alimente-se bem e durma o suficiente.</p></div>
+    </section>
+    <footer>FEITO PARA SUA ROTINA • CONSISTÊNCIA COM EQUILÍBRIO</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
